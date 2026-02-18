@@ -1,0 +1,46 @@
+<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Index.aspx.cs" Inherits="SportsWebApp.Index" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Sports Information</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+        }
+        .container {
+            width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+        .details {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #eef;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="container">
+            <h1>Sports List</h1>
+
+            <asp:DropDownList ID="ddlSports" runat="server" AutoPostBack="true" OnSelectedIndexChanged="ddlSports_SelectedIndexChanged">
+            </asp:DropDownList>
+
+            <div class="details">
+                <asp:Label ID="lblDetails" runat="server" Text="Select a sport to see details."></asp:Label>
+            </div>
+        </div>
+    </form>
+</body>
+</html>
